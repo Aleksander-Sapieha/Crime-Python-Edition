@@ -1,7 +1,7 @@
 from crime_types import uintz
 
 class Player:
-    def __init__(self, name) -> None:
+    def __init__(self, name: str) -> None:
         self.name: str = name
         self.health: uintz = uintz(100)
         self.health_max: uintz = uintz(100)
@@ -30,6 +30,6 @@ class Player:
         if self.money < uintz(0):
             self.money = uintz(0)
 
-def create_player(name) -> Player:
+def create_player(name: str) -> Player:
     player = Player(name)
     return player

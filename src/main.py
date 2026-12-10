@@ -13,7 +13,7 @@ def clear_screen() -> None:
 
 
 class Crime:
-    def __init__(self, name) -> None:
+    def __init__(self, name: str) -> None:
         self.player: Player = create_player(name)
 
     @staticmethod
